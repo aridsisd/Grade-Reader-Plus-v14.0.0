@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GradeVue Purple</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">☰</button>
+    <h1>GradeVue Purple</h1>
+    <div id="today"></div>
+  </header>
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <nav>
+      <a href="#/signin" class="nav-item">Sign in</a>
+      <a href="#/dashboard" class="nav-item">Dashboard</a>
+      <a href="#/gradebook" class="nav-item">Grade Book</a>
+      <a href="#/settings" class="nav-item">Settings</a>
+    </nav>
+  </aside>
+  <main id="app" tabindex="-1" aria-live="polite"></main>
+  <template id="tile-template">
+    <a class="tile" href="#"><div class="tile-icon"></div><div class="tile-label"></div></a>
+  </template>
+  <script src="assets/app.js"></script>
+</body>
+</html>
